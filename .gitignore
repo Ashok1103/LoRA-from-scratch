@@ -1,0 +1,10 @@
+mlruns/
+mlflow.db
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
