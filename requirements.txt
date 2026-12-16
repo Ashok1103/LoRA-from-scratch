@@ -1,0 +1,17 @@
+# Install torch separately first, matched to your CUDA version, before
+# installing the rest. This project was run with torch 2.7.1+cu118 on
+# Windows. See https://pytorch.org/get-started/locally/ for the right
+# command for your setup, plain `pip install torch` can pull a CPU-only
+# build depending on platform and pip version.
+
+transformers==5.26.0
+datasets==5.2.0
+accelerate==1.16.0
+peft==0.22.0
+bitsandbytes==0.50.2
+mlflow==3.18.0
+scikit-learn==1.8.0
+
+# needed only if you keep evaluate.py's confusion matrix plot
+matplotlib
+seaborn
